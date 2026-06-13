@@ -1,0 +1,262 @@
+@import url('https://fonts.google.com/specimen/Outfit');
+
+
+
+body{
+
+    background-color: hsl(30, 54%, 90%);
+    display: flex;
+    justify-content: center;
+
+    margin: 10%;
+
+}
+
+main h1{
+
+    width: 100%;
+    
+    font-size: 48px;
+    
+    font-family: serif;
+
+    display: flex;
+    justify-content: flex-start;
+
+    
+    margin: 0;
+}
+
+main p{
+
+    font-family: 'Outfit';
+    color: hsl(30, 10%, 34%);
+    
+}
+
+.box {
+
+    background-image: url(assets/images/image-omelette.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+
+    width: 100%;
+    height: 30vh;
+    
+    border-radius: 20px;
+
+}
+
+main{
+
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+
+    padding: 5%;
+
+    border-radius: 20px;
+    
+}
+
+.prep {
+
+    font-family: 'Outfit', sans-serif;
+
+    background-color: hsl(330, 100%, 98%);
+
+    padding: 5px 30px 5px;
+
+    border-radius: 20px;
+
+    color: hsl(332, 51%, 32%);
+
+}
+
+.prep ul{
+
+    color: hsl(30, 10%, 34%);
+    
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+    padding-left: 20px;
+}
+
+.prep ul li{
+
+    padding-left: 20px;
+
+}
+
+
+.prep div,
+title
+{
+
+   font-weight: 700;
+   
+}
+
+.title{
+    color: hsl(14, 45%, 36%);
+
+    font-weight: 100%;
+
+    font-size: 30px;
+}
+
+.ingred {
+
+
+    margin-bottom: 20px;
+
+}
+
+.ingred ul{
+
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+   
+    padding-left: 20px;
+
+}
+
+.ingred li{
+
+    font-family: 'Outfit' , sans-serif;
+
+    color: hsl(30, 10%, 34%);
+
+    padding-left: 20px;
+}
+
+
+
+.instruc li::marker {
+
+    color: hsl(14, 45%, 36%);
+    font-size: 17px;
+
+    font-weight: 500;
+
+    
+}
+
+.instruc li{
+
+    padding-left: 20px;
+    
+}
+
+.instruc ol{
+
+    padding-left: 20px;
+
+    font-family: 'Outfit' , sans-serif;
+
+    color: hsl(30, 10%, 34%);
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+.nutri {
+
+    font-weight: 400;
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+.nutri div{
+
+        font-family: "Outfit", sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.category {
+
+    list-style: none;
+
+    padding-left: 20px;
+
+    display: flex; 
+    justify-content: space-between;
+
+}
+
+.details {
+
+    width: 120px;
+    text-align: left;
+    font-weight: 700;
+    color: hsl(14, 45%, 36%);
+
+    margin-right: 200px;
+}
+
+.line {
+
+    width: 100%;
+    height: 1px;
+
+    background-color: hsl(30, 18%, 87%);
+
+
+}
+
+footer{
+
+    background-color: hsl(332, 51%, 32%);
+
+    height: 50px;
+
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0px 50px 0px;
+}
+
+footer a{
+    
+
+    text-decoration: none;
+
+    background-color: hsl(330, 100%, 98%);
+
+    padding: 10px 15px;
+
+    border-radius: 20px;
+}
+
+footer a:hover {
+
+    background-color: hsl(24, 5%, 18%);
+
+    color: white;
+
+}
+
+
+
+
+
+
+.attribution { font-size: 0.6875rem; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
